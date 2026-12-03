@@ -1,6 +1,6 @@
 # Antigravity Skills Repository
 
-> **Firma de autoría**: Repositorio y Habilidades creadas por Diego Bravo (<https://github.com/Eghost1>).
+> **Firma de autoría**: Repositorio y Habilidades creadas por Diego Bravo (<https://github.com/egox12>).
 
 ## Descripción
 
